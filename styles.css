@@ -42,6 +42,8 @@ main {
 
 h1 {
   font: inherit;
+  /* アプリ名の途中で折らない。折れるのは「/」のあと（<wbr>）だけ */
+  word-break: keep-all;
 }
 
 strong {
